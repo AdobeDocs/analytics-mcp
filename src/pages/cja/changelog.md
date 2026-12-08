@@ -7,6 +7,15 @@ description: Updates and improvements to the Customer Journey Analytics MCP serv
 
 Recent updates, improvements, and new capabilities for the Customer Journey Analytics MCP server and its skills. For Adobe Analytics updates, see the [Adobe Analytics changelog](../aa/changelog.md).
 
+### December 8, 2026
+
+* Added component highlights to Starter questions so agents can render referenced components in bold and reuse their IDs in follow-up tool calls.
+* Added a data view admin guide to `describeCja` covering supported time zone IDs and session definition rules for creating and validating data views.
+* Added a `limit` parameter to `listFrequentlyUsedWith` and `listSimilarTo` for pagination.
+* Added request throttling on the MCP endpoint to protect server availability under load.
+* Reported workspace project schema validation failures with clearer, more actionable errors.
+* Enabled AEP Copilot connectivity.
+
 ### November 16, 2026
 
 * Added the `cja-dimension-analysis` and `cja-funnel-health-check` [skills](skills.md).
