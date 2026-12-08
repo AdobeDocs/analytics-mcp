@@ -7,6 +7,13 @@ description: Updates and improvements to the Adobe Analytics MCP server and skil
 
 Recent updates, improvements, and new capabilities for the Adobe Analytics MCP server and its skills. For Customer Journey Analytics updates, see the [Customer Journey Analytics changelog](../cja/changelog.md).
 
+### December 8, 2026
+
+* Added component highlights to Starter questions so agents can render referenced components in bold and reuse their IDs in follow-up tool calls.
+* Added request throttling on the MCP endpoint to protect server availability under load.
+* Reported workspace project schema validation failures with clearer, more actionable errors.
+* Enabled AEP Copilot connectivity.
+
 ### November 2, 2026
 
 * Added `filterByName` to `findSegments` and `findCalculatedMetrics` for name-based lookups.
