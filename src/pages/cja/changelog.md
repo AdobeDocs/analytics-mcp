@@ -7,6 +7,14 @@ description: Updates and improvements to the Customer Journey Analytics MCP serv
 
 Recent updates, improvements, and new capabilities for the Customer Journey Analytics MCP server and its skills. For Adobe Analytics updates, see the [Adobe Analytics changelog](../aa/changelog.md).
 
+### December 29, 2026
+
+* Added the `cja-graph-investigation` [skill](skills.md) for graph-grounded customer journey investigations.
+* Added a `sandboxName` filter to `findDataViews` and documented sandbox expansions, with `describeDataView` returning partial results when some details are unavailable.
+* Required a data view for semantic searches and workspace project validation, and let callers set the scope of project search.
+* Hardened the CJA report-rendering skills to safely handle dimension values coming from site visitors.
+* Resolved an issue affecting `findMetrics` results.
+
 ### December 8, 2026
 
 * Added component highlights to Starter questions so agents can render referenced components in bold and reuse their IDs in follow-up tool calls.
